@@ -1,4 +1,4 @@
-[# 🎮 Unity / GameDev Projects
+# 🎮 Unity / GameDev Projects
 
 Games and prototypes I made in Unity &amp; C#. Click a project to open its repo.
 
